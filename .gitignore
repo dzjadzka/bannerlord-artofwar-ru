@@ -1,0 +1,18 @@
+﻿*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+bin/
+obj/
+
+# Packaged archives
+*.zip
+*.7z
+*.rar
+
+# Editor files
+.vscode/
+.idea/

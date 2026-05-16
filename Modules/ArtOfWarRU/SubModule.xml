@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Art of War RU Localization" />
+  <Id value="ArtOfWarRU" />
+  <Version value="v1.4.4-ru1" />
+  <DependedModules>
+    <DependedModule Id="ArtOfWar" />
+  </DependedModules>
+</Module>
